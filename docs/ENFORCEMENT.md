@@ -30,7 +30,7 @@ Every PR should include the four-pillar checklist. Reviewers verify each item:
 - [ ] **Supervised**: Are approval gates defined for high-risk actions?
 - [ ] **Orchestrated**: Is the execution efficient? No bloated context?
 - [ ] **Secured**: No hardcoded secrets? Injection scanning? Least privilege?
-- [ ] **Agents**: Role spec complete? Tool manifest declared? Memory scoped?
+- [ ] **Accountable**: Role spec complete? Tool manifest declared? Memory scoped?
 
 ## Adding New Agents
 

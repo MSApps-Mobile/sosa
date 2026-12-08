@@ -50,9 +50,9 @@ else
   echo "  ✅ No hardcoded secrets found"
 fi
 
-# Pillar 4: Agents — check for formal agent definition
+# Pillar 4: Accountable — check for formal agent definition
 echo ""
-echo "📋 Pillar 4: Agents"
+echo "📋 Pillar 4: Accountable"
 if grep -rq "tools\|tool.*manifest\|capability" "$TARGET" 2>/dev/null; then
   echo "  ✅ Tool/capability declarations found"
 else
