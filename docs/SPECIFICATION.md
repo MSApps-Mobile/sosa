@@ -48,7 +48,7 @@ An orchestrated system that wastes resources on redundant work, bloated context,
 | Output | Audit logging of all agent actions and decisions |
 | Context | Isolation between agent sessions; no cross-contamination |
 
-### 2.4 Accountable: every agent has a defined role and owner
+### 2.4 Accountable Is Formally Defined
 
 Every agent is a tuple **A = (R, T, M, P)**:
 
