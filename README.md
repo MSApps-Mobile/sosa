@@ -89,7 +89,7 @@ Agents follow **Plan → Act → Verify**. Tasks are coordinated through DAG exe
 | **Output** | Audit logging of all agent actions and decisions |
 | **Context** | Session isolation — no cross-agent context contamination |
 
-### 🤖 Accountable — Agents Formally Defined
+### 🤖 Accountable: every agent has a defined role and owner
 
 Every SOSA agent is a tuple **A = (R, T, M, P)**:
 
