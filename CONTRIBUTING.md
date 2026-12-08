@@ -36,7 +36,7 @@ Every PR carries the four-pillar checklist:
 - [ ] **Supervised:** are approval gates defined for high-risk actions?
 - [ ] **Orchestrated:** is the execution efficient — no bloated context or redundant tools?
 - [ ] **Secured:** no hardcoded secrets? injection scanning? least privilege?
-- [ ] **Agents:** role spec complete? tool manifest declared? memory scope defined?
+- [ ] **Accountable:** role spec complete? tool manifest declared? memory scope defined?
 
 ## Good first issues
 

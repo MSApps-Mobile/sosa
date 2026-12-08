@@ -1,6 +1,6 @@
 # SOSA™ Specification v1.0
 
-*Supervised Orchestrated Secured Agents — A Methodology for Production-Grade Autonomous AI Operations*
+*Supervised, Orchestrated, Secured, Accountable — A Methodology for Production-Grade Autonomous AI Operations*
 
 **Author:** Michal Shatz, MSApps Research
 **Date:** March 2026
@@ -48,7 +48,7 @@ An orchestrated system that wastes resources on redundant work, bloated context,
 | Output | Audit logging of all agent actions and decisions |
 | Context | Isolation between agent sessions; no cross-contamination |
 
-### 2.4 Agents Are Formally Defined
+### 2.4 Accountable: Agents Are Formally Defined
 
 Every agent is a tuple **A = (R, T, M, P)**:
 

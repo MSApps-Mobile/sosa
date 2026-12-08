@@ -15,7 +15,7 @@
 - [ ] **Supervised** — approval gates defined for high-risk actions
 - [ ] **Orchestrated** — efficient execution, no bloated context or redundant tools
 - [ ] **Secured** — no hardcoded secrets, injection scanning, least privilege
-- [ ] **Agents** — role spec complete, tool manifest declared, memory scope defined
+- [ ] **Accountable** — role spec complete, tool manifest declared, memory scope defined
 
 ## Verification
 

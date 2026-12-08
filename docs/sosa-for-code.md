@@ -1,4 +1,4 @@
-# SOSA™ for Code: Supervised Orchestrated Secured Agents
+# SOSA™ for Code: Supervised, Orchestrated, Secured, Accountable
 
 *A Methodology for Governing AI Coding Agents and Software Project Operations*
 
@@ -11,7 +11,7 @@
 
 ## Abstract
 
-AI coding agents—systems that autonomously generate, review, refactor, and deploy code—are rapidly becoming central participants in software engineering workflows. Yet the industry lacks a coherent governance framework for determining when these agents should act independently, when they require human oversight, and how multiple coding agents should coordinate across the software development lifecycle. Ungoverned coding agents introduce a novel category of engineering risk: silent technical debt accumulation, unreviewed security vulnerabilities committed at machine speed, and architectural drift that compounds across thousands of autonomous commits. We apply the SOSA™ (Supervised Orchestrated Secured Agents) methodology—originally developed for enterprise operations automation—to the specific domain of AI-assisted software engineering. We demonstrate how each SOSA pillar maps to concrete governance primitives for code generation, review, testing, deployment, and project coordination. We introduce the Plan-Code-Verify execution model, a code-specific instantiation of SOSA's Plan-Act-Verify loop, and define formal trust gradient mechanics for progressive coding autonomy. This paper provides engineering teams and platform architects with a principled framework for deploying coding agents that are productive without being reckless.
+AI coding agents—systems that autonomously generate, review, refactor, and deploy code—are rapidly becoming central participants in software engineering workflows. Yet the industry lacks a coherent governance framework for determining when these agents should act independently, when they require human oversight, and how multiple coding agents should coordinate across the software development lifecycle. Ungoverned coding agents introduce a novel category of engineering risk: silent technical debt accumulation, unreviewed security vulnerabilities committed at machine speed, and architectural drift that compounds across thousands of autonomous commits. We apply the SOSA™ (Supervised, Orchestrated, Secured, Accountable) methodology—originally developed for enterprise operations automation—to the specific domain of AI-assisted software engineering. We demonstrate how each SOSA pillar maps to concrete governance primitives for code generation, review, testing, deployment, and project coordination. We introduce the Plan-Code-Verify execution model, a code-specific instantiation of SOSA's Plan-Act-Verify loop, and define formal trust gradient mechanics for progressive coding autonomy. This paper provides engineering teams and platform architects with a principled framework for deploying coding agents that are productive without being reckless.
 
 **Keywords:** AI coding agents, software engineering automation, code generation governance, multi-agent development, SDLC automation, developer tools, agentic coding, code review, CI/CD agents
 
@@ -27,7 +27,7 @@ Yet this velocity creates a governance vacuum. When a human developer writes cod
 
 The failure modes are specific and consequential. Under-governed agents produce code that passes tests but violates team conventions, introduces dependency sprawl, or implements expedient solutions that create maintenance burdens. Over-governed agents require approval at every file write, reducing them to expensive autocomplete engines that deliver marginal productivity gains. Both extremes stem from the same root cause: the absence of a structured methodology for calibrating coding agent autonomy against software engineering risk.
 
-This paper applies SOSA™—Supervised Orchestrated Secured Agents—to the domain of AI-assisted software engineering. SOSA was originally developed as a general methodology for governing autonomous AI agents in enterprise operations [2]. Here we demonstrate that its four pillars—Supervised, Orchestrated, Secured, Agents—map naturally to the governance requirements of coding agents operating across the full software development lifecycle (SDLC): from requirements analysis through code generation, testing, deployment, and ongoing maintenance.
+This paper applies SOSA™—Supervised, Orchestrated, Secured, Accountable—to the domain of AI-assisted software engineering. SOSA was originally developed as a general methodology for governing autonomous AI agents in enterprise operations [2]. Here we demonstrate that its four pillars—Supervised, Orchestrated, Secured, Accountable—map naturally to the governance requirements of coding agents operating across the full software development lifecycle (SDLC): from requirements analysis through code generation, testing, deployment, and ongoing maintenance.
 
 ## 2. Related Work
 
@@ -47,7 +47,7 @@ Traditional software engineering methodologies—Agile [7], DevOps [6], Site Rel
 
 ### 2.4 The SOSA Foundation
 
-The SOSA methodology was introduced in Shatz [2] as a general framework for governing autonomous AI agents in enterprise operations. SOSA defines four interdependent pillars—Supervised, Orchestrated, Secured, Agents—and a Plan-Act-Verify execution loop with an adaptive trust gradient. The original paper demonstrated SOSA through OpsAgent, a platform automating business operations across 18+ department types. This paper extends SOSA to the software engineering domain, demonstrating that the methodology's governance primitives are sufficiently general to address the unique challenges of autonomous code generation and project operations.
+The SOSA methodology was introduced in Shatz [2] as a general framework for governing autonomous AI agents in enterprise operations. SOSA defines four interdependent pillars—Supervised, Orchestrated, Secured, Accountable—and a Plan-Act-Verify execution loop with an adaptive trust gradient. The original paper demonstrated SOSA through OpsAgent, a platform automating business operations across 18+ department types. This paper extends SOSA to the software engineering domain, demonstrating that the methodology's governance primitives are sufficiently general to address the unique challenges of autonomous code generation and project operations.
 
 ## 3. The Problem: Ungoverned Coding Agents
 
@@ -115,7 +115,7 @@ Security in the coding domain extends beyond network boundaries and credential m
 
 **Immutable audit trails.** Every code change, file access, shell command, and external API call is logged to an immutable audit store. The audit trail captures not just what the agent did, but the reasoning chain that led to each decision—enabling post-hoc analysis of why an agent chose a particular implementation approach and whether that choice was appropriate given the available context.
 
-### 4.4 Agents: The Coding Agent Specification
+### 4.4 Accountable: The Coding Agent Specification
 
 A SOSA-compliant coding agent is defined as a tuple **A_code = (R, T, M, P, K)** where R is the role specification, T is the tool manifest, M is the memory and context store, P is the planning policy, and K is the **codebase knowledge model**—an extension of the general SOSA agent tuple that captures the agent's understanding of the specific codebase it operates on.
 

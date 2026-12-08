@@ -13,7 +13,7 @@
   </a>
 </p>
 
-# SOSA™ — Supervised Orchestrated Secured Agents
+# SOSA™ — Supervised, Orchestrated, Secured, Accountable
 
 > **A governance framework for production-grade autonomous AI operations.**
 
@@ -89,7 +89,7 @@ Agents follow **Plan → Act → Verify**. Tasks are coordinated through DAG exe
 | **Output** | Audit logging of all agent actions and decisions |
 | **Context** | Session isolation — no cross-agent context contamination |
 
-### 🤖 Agents — Formally Defined
+### 🤖 Accountable — Agents Formally Defined
 
 Every SOSA agent is a tuple **A = (R, T, M, P)**:
 
@@ -225,7 +225,7 @@ Every PR includes the four-pillar checklist:
 - [ ] **Supervised:** Are approval gates defined for high-risk actions?
 - [ ] **Orchestrated:** Is the execution efficient? No bloated context or redundant tools?
 - [ ] **Secured:** No hardcoded secrets? Injection scanning? Least privilege enforced?
-- [ ] **Agents:** Role spec complete? Tool manifest declared? Memory scope defined?
+- [ ] **Accountable:** Role spec complete? Tool manifest declared? Memory scope defined?
 
 ---
 
