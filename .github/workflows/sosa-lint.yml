@@ -48,3 +48,30 @@ jobs:
             exit 1
           fi
           echo "Negative control correctly rejected."
+
+      - name: JSON reports agree with the positive and negative controls
+        run: |
+          python3 - <<'PY'
+          import json
+          import subprocess
+
+          for name, code, level in [
+              ('compliant-agent', 0, 'compliant'),
+              ('non-compliant-agent', 1, 'non-compliant'),
+          ]:
+              target = f'examples/{name}'
+              run = subprocess.run(
+                  ['./scripts/sosa-lint.sh', '--json', target],
+                  capture_output=True, text=True, check=False,
+              )
+              assert run.returncode == code, (name, run.returncode)
+              report = json.loads(run.stdout)
+              assert report['target'] == target
+              assert report['level'] == level
+              assert report['errors'] == code
+              assert report['warnings'] == 0
+              pillars = report['pillars']
+              assert set(pillars) == {'supervised', 'orchestrated', 'secured', 'agents'}
+              assert pillars['secured']['verdict'] == ('FAIL' if code else 'PASS')
+              assert len(pillars['secured']['findings']) == code
+          PY
